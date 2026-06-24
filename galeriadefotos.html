@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: left;
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        .galeria { 
+            display: grid; 
+            grid-template-columns: 400px; 
+            gap: 30px; 
+            margin: 0; 
+            justify-content: start; 
+            text-align: left; 
+        } 
+
+        .item-galeria {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .item-galeria img { 
+            width: 100%; 
+            height: auto; 
+            border-radius: 10px; 
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2); 
+            transition: transform 0.3s ease; 
+            cursor: pointer; 
+        } 
+
+        .item-galeria img:hover { 
+            transform: scale(1.03); 
+        }
+
+        .legenda h3 {
+            margin: 12px 0 4px 0;
+            font-size: 1.1rem;
+        }
+
+        .legenda p {
+            margin: 0;
+            color: #666;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Minha Galeria de Fotos</h1>
+
+    <div class="galeria">
+
+        <div class="item-galeria">
+            <img src="volei.jpg" alt="Foto 1">
+            <div class="legenda">
+                <h3>Volêi</h3>
+                <p>Desde sempre o volei semore foi um dos meus esportes favoritos, ams nunca tive
+                    disposiçao para jogar ou alguem pra jogar comigo.Mas, depois que eu cresci eu comecei
+                    a cuidar mais da minha saude e comecei a jogar volei com meus colegas de escola na quadra
+                    do Alphaville, e com o tempo eu aprendi mais coisas e a fazer as coisas do volei, nao sei se 
+                    quero contimuar fazendo por saude ou se tento fazer algo pra aperfeiçoar e virar jogadora.
+                </p>
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="brownie-de-chocolate.jpg" alt="Foto 2">
+            <div class="legenda">
+                <h3>Brownie de chocolate</h3>
+                <p>Gosto de fazer e comer brownie de chocolate quando estou chatada, sozinha, com fome ou algo esta
+                    me incomodando(é uma forma de deixar minha mente ocupada e me distrair pra nao ficar pensando muito)
+                    A receita é sempre a mesma e por isso fica meio chato, entao prefiro fazer ouvindo musica.
+                </p>
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="bolo-de-chocolate.jpg" alt="Foto 3">
+            <div class="legenda">
+                <h3>Bolo de chocolate</h3>
+                <p>O bolo de chocolate é pelo mesmo motivo do brownie, gosto de fazer quando minha tia pede e quando
+                    nao estou me sentindo muito bem mentalmente e emocionalmente, mas tamqbem faço quando estou com  muita
+                    vontade de comer algo doce.Sempre que eu faço, eu faço ouvindo alguma musica que eu gosto, sempre costuma ser
+                    um funk bom, alguma musica do filipe ret, alguma do veigh ou alguns pagodes que eu tenho muito costume de ouvir,
+                    assim eu acho que o bolo fica mais gostoso, eu fico mais feliz e animada.
+                </p>
+            </div>
+        </div>
+        <div class="item-galeria">
+            <img src="biologiaanimais.jpg" alt="Foto 4">
+            <div class="legenda">
+                <h3>Animais aquaticos(biologia marinha)</h3>
+                <p>Se tem uma area de estudos que me interessa muito é a area da biologia marinha, acho muito interessante os
+                    mergulhadores que postam alguns registros de varios acontecimentos ou quando postam falando sobre e tirando varias
+                    duvidas sobre qualquer animal aquatico.
+                </p>
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="montanha.jpg" alt="Foto 5">
+            <div class="legenda">
+                <h3>Saltos de montanhas</h3>
+                <p>Me interesso muito por saltos das montanhas ou paraquedas, é algo que parece ser libertador e gostoso de fazer
+                , a sensaçao de pular, sentir o vento no rosto, a adrenalina e um pouco de medo ao mesmo tempo deve ser algo muito bom.
+                Entao qualquer oportunidade que eu tiver de fazer algo relacionado a saltos de lugares alto eu com certeza vou sem pensar 2 vezes.
+                </p>
+            </div>
+        </div>
+
+        <div class="item-galeria">
+            <img src="vtriario.jpg" alt="Foto 6">
+            <div class="legenda">
+                <h3>Veterinaria</h3>
+                <p>Eu sempre admirei muito a area veterinaria, acho que é muito interessante e ao mesmo cobra muita responsabilidade.
+                    Eu sempre gostei muito de animais e sempre tive um enorme carinho por eles, e é algo que exige muito amor, entao se 
+                    eu tiver disposiçao e alguma oportunidade de trabalhar na arrea eu com certeza vou fazer de tudo pra conseguir.
+                </p>
+            </div>
+        </div>
+
+    </div> 
+
+</body>
+</html>
+Visito
